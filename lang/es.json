@@ -1,0 +1,8 @@
+{
+  "BVT.Settings.pause.name": "Pausar fichas no visibles",
+  "BVT.Settings.pause.hint": "Pausa los vídeos de las fichas que no se ven: fuera de la pantalla, ocultas o en la niebla. El vídeo continúa cuando la ficha vuelve a verse.",
+  "BVT.Settings.share.name": "Vídeo compartido",
+  "BVT.Settings.share.hint": "Muestra las fichas iguales con un solo vídeo en lugar de una copia para cada una.",
+  "BVT.Settings.phases.name": "Variedad de fichas iguales",
+  "BVT.Settings.phases.hint": "Cuántas copias del vídeo se mantienen para que un grupo grande de fichas iguales no se mueva a la vez. 1 es lo más ligero."
+}

@@ -1,0 +1,8 @@
+{
+  "BVT.Settings.pause.name": "Pause unseen tokens",
+  "BVT.Settings.pause.hint": "Pause the videos of tokens out of sight: off screen, hidden or in the fog. The video goes on when the token is visible again.",
+  "BVT.Settings.share.name": "Shared video",
+  "BVT.Settings.share.hint": "Show identical tokens from one video instead of running a copy for each.",
+  "BVT.Settings.phases.name": "Variety of identical tokens",
+  "BVT.Settings.phases.hint": "How many copies of the video to keep so that a large group of identical tokens does not move in step. 1 is the lightest."
+}
